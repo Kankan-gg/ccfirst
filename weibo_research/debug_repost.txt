@@ -1,0 +1,10 @@
+Forwards found for 5186226418091858: 6
+{"weibo_id": "5191030576252208", "user_id": "7772900724", "user_name": "蕲舟z", "content": "加油", "timestamp": "2025-07-22 02:13"}
+{"weibo_id": "5190861514082571", "user_id": "8012568546", "user_name": "yyyyujz_", "content": "", "timestamp": "2025-07-21 15:01"}
+{"weibo_id": "5190442257747768", "user_id": "8014347490", "user_name": "碎光里的诗", "content": "众志成城，共筑抗洪救灾防线", "timestamp": "2025-07-20 11:15"}
+
+--- Testing crawl_forward_chain ---
+Total forwards: 6, relations: 6
+{"from_user_id": "7772900724", "from_user_name": "蕲舟z", "to_weibo_id": "5186226418091858", "to_user_id": "2803301701", "to_user_name": "人民日报", "timestamp": "2025-07-22 02:13", "content": "加油"}
+{"from_user_id": "8012568546", "from_user_name": "yyyyujz_", "to_weibo_id": "5186226418091858", "to_user_id": "2803301701", "to_user_name": "人民日报", "timestamp": "2025-07-21 15:01", "content": ""}
+{"from_user_id": "8014347490", "from_user_name": "碎光里的诗", "to_weibo_id": "5186226418091858", "to_user_id": "2803301701", "to_user_name": "人民日报", "timestamp": "2025-07-20 11:15", "content": "众志成城，共筑抗洪救灾防线"}

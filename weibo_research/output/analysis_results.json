@@ -1,0 +1,137 @@
+{
+  "network_stats": {
+    "节点数": 208,
+    "边数": 200,
+    "网络直径": "N/A (不连通)",
+    "平均度": 1.9231,
+    "网络密度": 0.004645,
+    "聚类系数": 0.0451,
+    "连通分量数": 14,
+    "最大连通分量节点比": 0.1875
+  },
+  "key_brokers": [
+    {
+      "user_id": "1633537680",
+      "user_name": "地球镜头A",
+      "betweenness_centrality": 0.032855,
+      "degree": 38
+    },
+    {
+      "user_id": "7417347817",
+      "user_name": "成都熊猫虾公益队",
+      "betweenness_centrality": 0.016416,
+      "degree": 27
+    },
+    {
+      "user_id": "2286908003",
+      "user_name": "人民网",
+      "betweenness_centrality": 0.012945,
+      "degree": 24
+    },
+    {
+      "user_id": "3169721372",
+      "user_name": "巨流视频",
+      "betweenness_centrality": 0.012828,
+      "degree": 24
+    },
+    {
+      "user_id": "1619101101",
+      "user_name": "常觀世音",
+      "betweenness_centrality": 0.010834,
+      "degree": 22
+    },
+    {
+      "user_id": "2692536274",
+      "user_name": "垫江发布",
+      "betweenness_centrality": 0.009849,
+      "degree": 21
+    },
+    {
+      "user_id": "1642326133",
+      "user_name": "邓飞",
+      "betweenness_centrality": 0.00258,
+      "degree": 11
+    },
+    {
+      "user_id": "1618051664",
+      "user_name": "头条新闻",
+      "betweenness_centrality": 0.001266,
+      "degree": 8
+    },
+    {
+      "user_id": "2089358175",
+      "user_name": "微公益",
+      "betweenness_centrality": 0.000704,
+      "degree": 6
+    },
+    {
+      "user_id": "2057392851",
+      "user_name": "广西消防",
+      "betweenness_centrality": 0.000704,
+      "degree": 6
+    },
+    {
+      "user_id": "7030322196",
+      "user_name": "天眼新闻",
+      "betweenness_centrality": 0.000141,
+      "degree": 3
+    },
+    {
+      "user_id": "7310153968",
+      "user_name": "香港警察隊員佐級協會",
+      "betweenness_centrality": 4.7e-05,
+      "degree": 2
+    },
+    {
+      "user_id": "5016747047",
+      "user_name": "5016747047",
+      "betweenness_centrality": 2.3e-05,
+      "degree": 3
+    },
+    {
+      "user_id": "2685677853",
+      "user_name": "2685677853",
+      "betweenness_centrality": 2.3e-05,
+      "degree": 3
+    },
+    {
+      "user_id": "6330055795",
+      "user_name": "6330055795",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    },
+    {
+      "user_id": "7873896489",
+      "user_name": "7873896489",
+      "betweenness_centrality": 0.0,
+      "degree": 2
+    },
+    {
+      "user_id": "7785915410",
+      "user_name": "7785915410",
+      "betweenness_centrality": 0.0,
+      "degree": 2
+    },
+    {
+      "user_id": "5688250418",
+      "user_name": "5688250418",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    },
+    {
+      "user_id": "7482916652",
+      "user_name": "7482916652",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    },
+    {
+      "user_id": "7747673003",
+      "user_name": "7747673003",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    }
+  ],
+  "num_communities": 14,
+  "analysis_time": "2026-05-31 16:23:44",
+  "output_dir": "output"
+}

@@ -1,0 +1,9 @@
+Cookie length: 319
+URL: https://m.weibo.cn/api/statuses/repostTimeline?id=5186226418091858&page=1
+API ok: 1
+Keys: ['ok', 'msg', 'data']
+data type: dict
+data keys: ['data', 'total_number', 'hot_total_number', 'max']
+total_number: 1871
+inner data length: 3
+First reposter: 蕲舟z ID:7772900724

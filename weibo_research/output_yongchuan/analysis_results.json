@@ -1,0 +1,137 @@
+{
+  "network_stats": {
+    "节点数": 91,
+    "边数": 85,
+    "网络直径": "N/A (不连通)",
+    "平均度": 1.8681,
+    "网络密度": 0.010379,
+    "聚类系数": 0.0741,
+    "连通分量数": 10,
+    "最大连通分量节点比": 0.3076923076923077
+  },
+  "key_brokers": [
+    {
+      "user_id": "5750600479",
+      "user_name": "地球知识局",
+      "betweenness_centrality": 0.086767,
+      "degree": 27
+    },
+    {
+      "user_id": "1784473157",
+      "user_name": "中国新闻网",
+      "betweenness_centrality": 0.042697,
+      "degree": 19
+    },
+    {
+      "user_id": "1976397595",
+      "user_name": "乐山新闻网官方微博",
+      "betweenness_centrality": 0.008989,
+      "degree": 9
+    },
+    {
+      "user_id": "7750822151",
+      "user_name": "新浪新闻滚动",
+      "betweenness_centrality": 0.005243,
+      "degree": 7
+    },
+    {
+      "user_id": "5615711851",
+      "user_name": "小薯挞",
+      "betweenness_centrality": 0.003496,
+      "degree": 6
+    },
+    {
+      "user_id": "3881660513",
+      "user_name": "四川应急",
+      "betweenness_centrality": 0.001498,
+      "degree": 4
+    },
+    {
+      "user_id": "7516679696",
+      "user_name": "九派新闻",
+      "betweenness_centrality": 0.001498,
+      "degree": 4
+    },
+    {
+      "user_id": "7868540680",
+      "user_name": "星缘揪小星",
+      "betweenness_centrality": 0.00025,
+      "degree": 2
+    },
+    {
+      "user_id": "2794125410",
+      "user_name": "蜜糖宝贝ic",
+      "betweenness_centrality": 0.00025,
+      "degree": 2
+    },
+    {
+      "user_id": "1111681197",
+      "user_name": "1111681197",
+      "betweenness_centrality": 0.000125,
+      "degree": 3
+    },
+    {
+      "user_id": "2394958980",
+      "user_name": "2394958980",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    },
+    {
+      "user_id": "7582506620",
+      "user_name": "7582506620",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    },
+    {
+      "user_id": "7597959263",
+      "user_name": "7597959263",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    },
+    {
+      "user_id": "5602787414",
+      "user_name": "5602787414",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    },
+    {
+      "user_id": "3787126342",
+      "user_name": "3787126342",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    },
+    {
+      "user_id": "7771210583",
+      "user_name": "晏秋秋",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    },
+    {
+      "user_id": "7283950363",
+      "user_name": "7283950363",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    },
+    {
+      "user_id": "8420143695",
+      "user_name": "8420143695",
+      "betweenness_centrality": 0.0,
+      "degree": 2
+    },
+    {
+      "user_id": "7632515487",
+      "user_name": "7632515487",
+      "betweenness_centrality": 0.0,
+      "degree": 2
+    },
+    {
+      "user_id": "1297052862",
+      "user_name": "1297052862",
+      "betweenness_centrality": 0.0,
+      "degree": 1
+    }
+  ],
+  "num_communities": 10,
+  "analysis_time": "2026-06-08 11:00:36",
+  "output_dir": "output_yongchuan"
+}
